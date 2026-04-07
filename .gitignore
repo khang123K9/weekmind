@@ -1,0 +1,8 @@
+node_modules
+.env
+.vercel
+server-test.log
+server-test.err.log
+
+.DS_Store
+Thumbs.db
